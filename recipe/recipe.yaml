@@ -1,5 +1,5 @@
 context:
-  version: "0.18.0"
+  version: "0.19.0"
 
 package:
   name: fastpotify
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/crmne/spotifast/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 8343411b9b5fb1fbbecc95aeccf3ef751298dd5764dd4db8818df27bfc165c51
+  sha256: 7ddc223ed6a8eecec7c80c3c2239c58a59d7d35901587e572831daadc2770187
 
 build:
   number: 0
